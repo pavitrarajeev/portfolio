@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Pavithra Rajeev, a Computer Science and Engineering student specializing in Artificial Intelligence."
+    />
+    <title>pavi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+    <div class="orb orb-3" aria-hidden="true"></div>
+    <div class="orb orb-4" aria-hidden="true"></div>
+
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="cursor-mask" aria-hidden="true"></div>
+
+    <header class="g-bar">
+      <div class="nav-inner">
+        <a class="brand" href="#home" data-route="home">pavi.</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#projects" data-route="projects">Projects</a>
+          <a href="#showcase" data-route="showcase">3D Lab</a>
+          <a href="#about" data-route="about">About</a>
+          <a href="#contact" data-route="contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <div class="theme-picker" data-theme-picker>
+            <button class="theme-toggle" type="button" aria-expanded="false" aria-label="Change theme">
+              <span class="theme-orb"></span>
+              <span class="theme-name">Obsidian</span>
+              <svg viewBox="0 0 24 24" class="theme-chevron" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="theme-panel" role="menu" aria-label="Colour theme"></div>
+          </div>
+          <span class="status-pill desktop-only">
+            <span></span>
+            Open
+          </span>
+          <a class="icon-link desktop-only" href="https://www.linkedin.com/in/pavithra-rajeev-97a960284/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.38 8.03h4.24V23H.38V8.03zM8.09 8.03h4.06v2.05h.06c.57-1.08 1.95-2.22 4.01-2.22 4.29 0 5.08 2.82 5.08 6.49V23h-4.23v-7.67c0-1.83-.03-4.18-2.55-4.18-2.55 0-2.94 1.99-2.94 4.05V23H8.09V8.03z"></path>
+            </svg>
+          </a>
+          <button class="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+            <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg class="close-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#projects" data-route="projects">Projects</a>
+      <a href="#showcase" data-route="showcase">3D Lab</a>
+      <a href="#about" data-route="about">About</a>
+      <a href="#contact" data-route="contact">Contact</a>
+      <div class="mobile-drawer-foot">
+        <span><i></i> Open to Work</span>
+        <a href="https://www.linkedin.com/in/pavithra-rajeev-97a960284/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+
+    <main id="app">
+      <section class="view active" id="home" data-view="home">
+        <div class="home-shell">
+          <div class="grid-overlay" aria-hidden="true"></div>
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="hero-tag reveal">
+                <span><i></i> Final Year · CSE (AI) · MBCET · 2026</span>
+              </div>
+              <h1 class="hero-title reveal">Pavithra <br class="mobile-name-break" />Rajeev<span>.</span></h1>
+              <div class="accent-line reveal"></div>
+              <div class="role-line reveal">
+                <span>AI Student</span>
+                <i></i>
+                <span>Machine Learning Learner</span>
+              </div>
+              <p class="hero-bio reveal">
+                Computer Science and Engineering student specializing in Artificial Intelligence, focused on practical coding, analytical problem-solving, and meaningful technology work.
+              </p>
+              <div class="cta-row reveal">
+                <a class="btn btn-primary" href="#projects" data-route="projects">View Works <span class="arr"></span></a>
+                <a class="btn btn-ghost" href="#contact" data-route="contact">Get in Touch</a>
+                <a class="btn btn-ghost desktop-only" href="https://www.linkedin.com/in/pavithra-rajeev-97a960284/" target="_blank" rel="noopener noreferrer">linkedin/pavithra</a>
+              </div>
+              <div class="stats-grid reveal">
+                <article class="g1 g-hi stat-card accent">
+                  <small>CGPA</small>
+                  <strong>8.49</strong>
+                  <span>Out of 10</span>
+                </article>
+                <article class="g1 g-hi stat-card">
+                  <small>Projects</small>
+                  <strong>2+</strong>
+                  <span>Applied ML + Web</span>
+                </article>
+                <article class="g1 g-hi stat-card">
+                  <small>Stack</small>
+                  <strong>6+</strong>
+                  <span>Core Skills</span>
+                </article>
+                <article class="g1 g-hi stat-card">
+                  <small>Base</small>
+                  <strong>TVM</strong>
+                  <span>Kerala, India</span>
+                </article>
+              </div>
+            </div>
+
+            <div class="photo-column reveal">
+              <div class="work-badge">
+                <span><i></i> Open to Work</span>
+              </div>
+              <div class="photo-wrap g-hi3">
+                <div class="photo-tilt">
+                  <img src="assets/pavi.jpg" alt="Pavithra Rajeev" />
+                  <img class="photo-mono" src="assets/pavi.jpg" alt="" aria-hidden="true" />
+                  <div class="photo-shade"></div>
+                  <div class="photo-shine"></div>
+                  <span class="photo-note">Hover for colour →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mobile-photo">
+            <img src="assets/pavi.jpg" alt="Pavithra Rajeev" />
+            <div><i></i> Open to Work</div>
+          </div>
+        </div>
+
+        <div class="marquee reveal">
+          <div class="marquee-track">
+            <span>AI · Machine Learning</span><i></i>
+            <span>Python · SQL · JavaScript</span><i></i>
+            <span>HTML · CSS · MongoDB</span><i></i>
+            <span>Dementia Monitoring Platform</span><i></i>
+            <span>Customer Churn Prediction</span><i></i>
+            <span>Thiruvananthapuram · Kerala</span><i></i>
+            <span>Open to Work · 2026</span><i></i>
+            <span>AI · Machine Learning</span><i></i>
+            <span>Python · SQL · JavaScript</span><i></i>
+            <span>HTML · CSS · MongoDB</span><i></i>
+            <span>Dementia Monitoring Platform</span><i></i>
+            <span>Customer Churn Prediction</span><i></i>
+            <span>Thiruvananthapuram · Kerala</span><i></i>
+            <span>Open to Work · 2026</span><i></i>
+          </div>
+        </div>
+
+        <div class="teaser-grid">
+          <article class="g2 g-shine g-hi2 reveal">
+            <small class="text-label">+002 / Featured</small>
+            <h2>Selected<br />Works.</h2>
+            <p>Machine learning · cognitive assessment platform · churn prediction.</p>
+            <a href="#projects" data-route="projects">View All <span class="arr"></span></a>
+          </article>
+          <article class="g2 g-shine g-hi2 reveal">
+            <small class="text-label">+003 / Story</small>
+            <h2>Career<br />Focused.</h2>
+            <p>Learning through collaboration, practical projects, and consistent technical growth.</p>
+            <a href="#about" data-route="about">Read More <span class="arr"></span></a>
+          </article>
+          <article class="g-accent g-hi2 reveal">
+            <small class="text-label">+004 / Contact</small>
+            <h2>Let's Build<br />Something.</h2>
+            <p>Available for internships, entry-level roles, and project collaborations.</p>
+            <a href="#contact" data-route="contact">Get in Touch <span class="arr"></span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="projects" data-view="projects">
+        <div class="page">
+          <div class="page-hero reveal">
+            <small class="text-label">+001 / Projects</small>
+            <div>
+              <h1>Selected<br />Works.</h1>
+              <p>2 resume projects across machine learning, web platforms, and predictive analytics.</p>
+            </div>
+          </div>
+          <div class="filter-bar g1 reveal" role="tablist" aria-label="Project filters">
+            <span>Filter</span>
+            <button class="active" type="button" data-filter="All">All</button>
+            <button type="button" data-filter="AI / Healthcare">AI / Healthcare</button>
+            <button type="button" data-filter="Machine Learning">Machine Learning</button>
+          </div>
+          <div class="projects-grid" id="projects-grid"></div>
+          <div class="g2 g-shine g-hi2 github-cta reveal">
+            <div>
+              <small class="text-label">+002 / Profile</small>
+              <h2>Connect<br />on LinkedIn.</h2>
+              <p>Resume profile at linkedin.com/in/pavithra-rajeev-97a960284.</p>
+            </div>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/pavithra-rajeev-97a960284/" target="_blank" rel="noopener noreferrer">pavithra <span class="arr"></span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="showcase" data-view="showcase">
+        <div class="page">
+          <div class="page-hero reveal">
+            <small class="text-label">+001 / 3D Showcase</small>
+            <div>
+              <h1>Interactive<br />Project Lab.</h1>
+              <p>Move cursor near the project number to reveal it. Click to explore.</p>
+            </div>
+          </div>
+          <div class="lab-layout">
+            <div>
+              <div class="lab-controls reveal">
+                <span id="lab-count">01 / 02</span>
+                <div>
+                  <button class="btn btn-ghost btn-icon" type="button" data-lab-prev aria-label="Previous project"></button>
+                  <button class="btn btn-ghost btn-icon next" type="button" data-lab-next aria-label="Next project"></button>
+                </div>
+              </div>
+              <div class="lab-grid" id="lab-grid"></div>
+            </div>
+            <aside class="g2 g-hi2 lab-panel reveal" id="lab-panel"></aside>
+          </div>
+          <div class="divider"></div>
+          <div class="g1 g-hi2 g-shine github-cta reveal">
+            <div>
+              <small class="text-label">+002 / LinkedIn</small>
+              <h2>Explore more<br />online.</h2>
+              <p>See Pavithra's public profile and academic background.</p>
+            </div>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/pavithra-rajeev-97a960284/" target="_blank" rel="noopener noreferrer">pavi <span class="arr"></span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="about" data-view="about">
+        <div class="page">
+          <div class="about-hero">
+            <article class="g1 g-hi2 g-shine reveal">
+              <small class="text-label">X / Labs</small>
+              <h1 class="grad-text">Lab<span>.</span></h1>
+              <p>Thiruvananthapuram, Kerala · 2026</p>
+            </article>
+            <div class="about-stack">
+              <div class="about-accent-bar reveal">B.Tech CSE (AI) · MBCET · 2026</div>
+              <article class="g2 g-hi2 about-card reveal">
+                <small class="text-label">Pavithra Rajeev</small>
+                <h2>Computer Science &<br />AI Student</h2>
+                <p>
+                  Aiming to build a stable and meaningful career in technology by gaining practical experience, strengthening coding and analytical skills, and contributing to innovative real-world projects.
+                </p>
+                <div class="pill-row">
+                  <span>CGPA 8.49</span>
+                  <span>MBCET</span>
+                  <span class="tag-accent">Open to Work</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <article class="g1 g-hi2 story-card reveal">
+            <div>
+              <small class="text-label">+002 / Story</small>
+              <h2>Growth<br />Focused<br />Learner.</h2>
+            </div>
+            <div>
+              <p>
+                Pavithra is a Computer Science and Engineering student specializing in Artificial Intelligence at Mar Baselios College of Engineering and Technology, Thiruvananthapuram.
+              </p>
+              <p>
+                Her work includes a dementia detection and monitoring platform with cognitive assessments, Flask-based ML prediction, and web-based doctor insights.
+              </p>
+              <p>
+                She has also completed a customer churn prediction project using Logistic Regression, Random Forest, Gradient Boosting, EDA, feature engineering, and model evaluation.
+              </p>
+            </div>
+          </article>
+
+          <div class="section-label reveal">+003 / Education</div>
+          <div class="education-grid">
+            <article class="g1 g-shine g-hi reveal">
+              <small>2022 - 2026</small>
+              <h3>Mar Baselios College of Engineering and Technology</h3>
+              <p>B.Tech · Computer Science & Engineering · Artificial Intelligence</p>
+              <strong>CGPA 8.49 / 10</strong>
+            </article>
+            <article class="g1 g-shine g-hi reveal">
+              <small>2022</small>
+              <h3>Holy Angels Convent Higher Secondary School</h3>
+              <p>12th · KBHSE</p>
+              <strong>94.72 / 100</strong>
+            </article>
+            <article class="g1 g-shine g-hi reveal">
+              <small>2020</small>
+              <h3>Sivagiri Sree Narayana Senior Secondary School</h3>
+              <p>10th · CBSE</p>
+              <strong>93.80 / 100</strong>
+            </article>
+          </div>
+
+          <div class="section-label reveal">+004 / Capabilities</div>
+          <div class="skills-grid">
+            <article class="g1 g-shine g-hi reveal">
+              <h3 class="text-label">Programming</h3>
+              <ul><li>Python</li><li>JavaScript</li><li>SQL</li></ul>
+            </article>
+            <article class="g1 g-shine g-hi reveal">
+              <h3 class="text-label">Web</h3>
+              <ul><li>HTML</li><li>CSS</li><li>NodeJS / Express</li></ul>
+            </article>
+            <article class="g1 g-shine g-hi reveal">
+              <h3 class="text-label">AI / Data</h3>
+              <ul><li>Machine Learning</li><li>Logistic Regression</li><li>Random Forest</li></ul>
+            </article>
+          </div>
+
+          <div class="social-card g1 g-hi2 reveal">
+            <small class="text-label">+005 / Find Me Online</small>
+            <a href="https://www.linkedin.com/in/pavithra-rajeev-97a960284/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arr"></span></a>
+            <a href="mailto:pavithrarajeev.b22cs2144@mbcet.ac.in">Email <span class="arr"></span></a>
+            <a href="tel:+919778028905">Phone <span class="arr"></span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="contact" data-view="contact">
+        <div class="page contact-page">
+          <div class="contact-layout">
+            <div class="contact-left">
+              <article class="g2 g-hi2 reveal">
+                <small class="text-label">Contact / 001</small>
+                <h1 class="grad-text">Lab<span>.</span></h1>
+                <p>Open to entry-level roles, internships, and collaborative projects in software and AI.</p>
+                <small class="find-label">Find me —</small>
+                <a href="https://www.linkedin.com/in/pavithra-rajeev-97a960284/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arr"></span></a>
+                <a href="mailto:pavithrarajeev.b22cs2144@mbcet.ac.in">Email <span class="arr"></span></a>
+                <a href="tel:+919778028905">Phone <span class="arr"></span></a>
+              </article>
+              <article class="g1 g-hi contact-info reveal">
+                <div><small>Email</small><span>pavithrarajeev.b22cs2144@mbcet.ac.in</span></div>
+                <div><small>Based in</small><span>Thiruvananthapuram, IN</span></div>
+                <div><small>Status</small><span>Open to Work · 2026</span></div>
+              </article>
+            </div>
+            <article class="g3 g-hi2 contact-form-card reveal">
+              <div class="form-success" hidden>
+                <h2 class="grad-text-warm">Sent<span>.</span></h2>
+                <p>Thanks! I'll get back to you soon.</p>
+              </div>
+              <form class="contact-form">
+                <div class="form-head">
+                  <small class="text-label">Start a Project</small>
+                  <h2 class="grad-text">Let's build<br />something great.</h2>
+                </div>
+                <label>
+                  <span>01 / Full Name</span>
+                  <input class="g-input" required type="text" name="name" placeholder="Your name" />
+                </label>
+                <label>
+                  <span>02 / Email Address</span>
+                  <input class="g-input" required type="email" name="email" placeholder="your@email.com" />
+                </label>
+                <label>
+                  <span>03 / Message</span>
+                  <textarea class="g-input" required name="message" rows="4" placeholder="Tell me about your project or idea..."></textarea>
+                </label>
+                <button class="btn btn-primary" type="submit">Send Message <span class="arr"></span></button>
+              </form>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>pavi.</strong>
+        <span>Pavithra Rajeev © 2026</span>
+      </div>
+      <nav>
+        <a href="#home" data-route="home">Home</a>
+        <a href="#projects" data-route="projects">Works</a>
+        <a href="#showcase" data-route="showcase">3D Lab</a>
+        <a href="#about" data-route="about">About</a>
+        <a href="#contact" data-route="contact">Contact</a>
+      </nav>
+      <span>HTML · CSS · JS</span>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
